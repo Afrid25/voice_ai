@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voice AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="left-panel">
+            <div id="system-stats">
+                <h3>System Stats</h3>
+                <p>CPU: <span id="cpu">0%</span></p>
+                <p>RAM: <span id="ram">0%</span></p>
+                <p>Disk: <span id="disk">0%</span></p>
+            </div>
+            <div id="mic-status">
+                <h3>Mic Status</h3>
+                <p id="status">Inactive</p>
+            </div>
+        </div>
+        <div id="center-panel">
+            <div id="visualizer"></div>
+        </div>
+        <div id="right-panel">
+            <div id="chat">
+                <h3>Chat</h3>
+                <div id="messages"></div>
+            </div>
+        </div>
+        <div id="bottom-panel">
+            <button id="mic-btn">🎤 Start Listening</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="visualizer.js"></script>
+    <script src="renderer.js"></script>
+</body>
+</html>

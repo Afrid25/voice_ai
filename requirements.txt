@@ -1,0 +1,9 @@
+vosk
+edge-tts
+pyttsx3
+langdetect
+websocket-server
+google-cloud-speech
+pyaudio
+google-generativeai
+openai
